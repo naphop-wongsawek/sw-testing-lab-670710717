@@ -1,0 +1,11 @@
+TC,weight_kg,distance_km,member,expected_baht,technique
+TC01,0.1,1,none,50,BVA
+TC02,1.0,50,none,50,BVA
+TC03,1.1,51,VIP,127.5,BVA+DT
+TC04,5.0,200,normal,142.5,BVA+DT
+TC05,5.1,201,normal,285,BVA+DT
+TC06,10.0,500,none,300,BVA
+TC07,10.1,501,VIP,467.5,BVA+DT
+TC08,20.0,50,none,350,BVA
+TC09,20.1,100,VIP,ไม่รับจัดส่ง,BVA
+TC10,0.0,100,normal,ไม่รับจัดส่ง,BVA
